@@ -1,0 +1,22 @@
+[INQUIRY] Entry-Level {Role} Opportunities — at {Company}
+
+Hi {Name},
+
+I know you are busy scaling operations and managing talent workflows for {Company}, so I will keep this brief. 
+
+I’m a Computer Science Engineering student tracking your team's regional growth, specifically around {Personalization}. Rather than dropping a generic application into an automated portal, I wanted to reach out directly to see if you have planned headcount for technical interns or entry-level data talent within your APAC teams.
+
+I have attached my resume to this email, highlighting exactly how I can support your data and operational pipelines from day one:
+* Core Technical Stack: Proficient in Python, SQL, pandas/numpy libraries, and building structured data workflows.
+* Analytical Value: Extracting clean insights from raw data, automating manual ETL steps, and maintaining database consistency.
+* Operational Autonomy: I specialize in taking repetitive data tracking, logging, or pipeline cleanup tasks off your team's plate with clear documentation and minimal oversight.
+
+I understand that team bandwidth and headcount constraints vary, but if there are active or upcoming milestones at {Company} where junior technical support would be valuable, I would love to be considered. 
+
+If you don't have open matching criteria right now, no worries at all—I would be grateful to remain on your radar for future talent pipelines.
+
+Best regards,
+
+Mehtab Singh Sidhu
+www.linkedin.com/mehtab-singh-sidhu
+www.github.com/Mehtab23455

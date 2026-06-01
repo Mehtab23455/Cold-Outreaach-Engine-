@@ -1,0 +1,26 @@
+[Research Inquiry] Prospective Research Intern — at {Company}
+
+Dear {Name},
+
+I hope this email finds you well. 
+
+I am a Computer Science Engineering student tracking your laboratory's recent research publications, specifically your work around {Personalization}. I am writing to inquire about potential research internship or remote research assistant opportunities within your group.
+
+My background is heavily focused on writing clean, deterministic backend code, configuring automated ETL pipelines, and optimizing algorithmic execution logic. Instead of requiring extensive oversight, my goal is to provide engineering support to your current Ph.D. candidates or postdocs by taking complex data preparation and code deployment workflows off their plates.
+
+I have attached my academic resume to this email, highlighting my foundational strengths:
+* Core Engineering Stack: Proficient in Python, C++, SQL, and handling deep data analysis frameworks (pandas, NumPy).
+* Data Pipeline Focus: Automating raw data ingestion pipelines, cleaning large scale unstructured text/visual datasets, and optimizing model evaluation loops.
+* System Autonomy: Experienced in managing data systems securely using Poetry environment layers, structured JSON parsing, and modular system design.
+
+I know your group's schedule is demanding, but if you have an open slot or a brief 5-minute window next week, I would welcome the chance to learn if there are any infrastructure bottlenecks or code refactoring tasks your team needs help with.
+
+If you don't have available capacity or funding for an internship right now, I completely understand and would still be grateful for any advice you might share on matching your lab's future core milestones.
+
+Thank you for your time and consideration.
+
+Sincerely,
+
+Mehtab Singh Sidhu
+www.linkedin.com/mehtab-singh-sidhu
+www.github.com/Mehtab23455
